@@ -1,7 +1,7 @@
 {
-  "version": "3.1.6",
-  "versionCode": 31600,
-  "url": "https://github.com/YoTeAyudoESP/pcshogar.github.io/releases/download/v3.1.6/PCSHogar_Setup_v3.1.6.apk",
-  "windowsUrl": "https://github.com/YoTeAyudoESP/pcshogar.github.io/releases/download/v3.1.6/PCSHogar_Setup_v3.1.6.exe",
-  "releaseNotes": "Novedades versión 3.1.6:\n- 🏷️ Categoría Real de Ingresos: El Dashboard e Informes muestran ahora la categoría real configurada para cada ingreso (Nómina, Venta, Devolución...) en lugar del tipo genérico.\n- 🐷 Corrección de Falso Desajuste con Huchas: Eliminado el falso aviso de desajuste patrimonial provocado por gastos de tarjeta de crédito financiados desde huchas, que se contabilizaban dos veces.\n- ✅ Gastos Futuros con Hucha sin Bloqueo: Al crear un gasto financiado por una hucha sin saldo suficiente, la app ahora lo permite con un aviso informativo amarillo en lugar de bloquear el guardado."
+  "version": "3.1.7",
+  "versionCode": 31700,
+  "url": "https://github.com/YoTeAyudoESP/pcshogar.github.io/releases/download/v3.1.7/PCSHogar_Setup_v3.1.7.apk",
+  "windowsUrl": "https://github.com/YoTeAyudoESP/pcshogar.github.io/releases/download/v3.1.7/PCSHogar_Setup_v3.1.7.exe",
+  "releaseNotes": "Novedades versión 3.1.7:\n- 🏷️ Categorías en Ingresos Fijos: Ahora puedes elegir categoría al crear o editar ingresos fijos y se hereda automáticamente al confirmarlos.\n- 🏦 Préstamos más Flexibles: Eliminado el auto-marcado y bloqueo erróneo de la primera cuota al crear/editar un préstamo, y ya es posible eliminar préstamos sin cuotas ni amortizaciones pagadas sin alterar tus cuentas.\n- 💳 Claridad en Cuotas con Tarjeta: El gasto fijo generado por un préstamo asociado a tarjeta muestra ahora un aviso con la tarjeta vinculada manteniendo el cobro en tu banco.\n- 🐷 Huchas y Fechas Exactas: Corregida la fecha de confirmación en hora local, protegidas las plantillas fijas frente al cambio de mes y activado el ahorro automático por cada fuente en huchas con múltiples ingresos.\n- 📅 Avisos de Fin de Mes y Devoluciones: Corregido el aviso de pagos previstos en el último día del mes y restaurado el cómputo de devoluciones en el Disponible del Mes."
 }
